@@ -1,0 +1,346 @@
+@import url('https://fonts.googleapis.com/css2?family=Borel&display=swap');
+* {
+    box-sizing: border-box; /* Garante que padding e borda não aumentem o tamanho final do elemento */
+}
+
+:root {
+    --primary-color:#feac89; /* Define a cor primária como uma variável */
+    --secondary-color: #c20000; /* Define a cor secundária como uma variável */
+    --tertiary-color: #fcd96d; /* Define a cor terciária como uma variável */
+    --quaternary-color: #FC806D;
+    --bg-color: #FFE2C7; /* Define a cor de fundo como uma variável */
+}
+
+body {
+    margin: 0; /* Remove a margem padrão do corpo da página */
+    color: var(--secondary-color); /* Define a cor do texto padrão usando a variável --secondary-color */
+    font-family:"Borel", cursive; /* Define a família da fonte para Quicksand */
+    position: relative; /* Necessário para o z-index do pseudo-elemento */
+}
+
+body::before {
+    content: "";
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-image: url('https://img.freepik.com/fotos-premium/fios-coloridos_1141898-1160.jpg'); /* Substitua pelo caminho da sua imagem */
+    background-size: cover; /* Faz a imagem cobrir todo o fundo */
+    background-repeat: no-repeat; /* Impede a repetição da imagem */
+    background-position: center; /* Centraliza a imagem */
+    z-index: -1; /* Coloca a imagem atrás do conteúdo */
+}
+
+header {
+    padding: 30px; /* Adiciona preenchimento interno (2rem em cima/baixo, 1rem nos lados) */
+    padding: 30px 30px 15px; /* Adiciona preenchimento interno (topo, laterais, fundo) */
+    display: flex; /* Habilita o layout flexbox */
+    align-items: center; /* Alinha os itens verticalmente ao centro */
+    justify-content: space-between; /* Distribui os itens com espaço igual ao redor deles */
+    position: sticky; /* Faz o cabeçalho "grudar" no topo da página ao rolar */
+    top: 0; /* Posição do topo para o efeito "sticky" */
+    background: var(--primary-color); /* Define a cor de fundo do cabeçalho */
+    z-index: 10; /* Garante que o cabeçalho fique acima de outros elementos */
+    border-bottom: 1px solid var(--tertiary-color); /* Adiciona uma borda inferior sutil */
+    gap: 1rem; /* Adiciona um espaçamento entre os elementos flex */
+}
+
+header h1 {
+    font-size: 65px; /* Define o tamanho da fonte do título */
+    margin: 15px 0 0 20px; /* Adiciona margem: 10px no topo e 20px na esquerda */
+    font-weight: 500; /* Define o peso da fonte */
+    white-space: nowrap; /* Impede que o texto do título quebre em várias linhas */
+    cursor: pointer; /* Indica que o título é clicável */
+}
+
+div input {
+    padding: 0.375rem 0.75rem; /* Adiciona preenchimento interno ao campo de input */
+    border-radius: 1rem; /* Arredonda as bordas do input */
+    border: 1px solid var(--secondary-color); /* Define a borda do input */
+    background: var(--bg-color); /* Define a cor de fundo do input */
+    font-family: inherit; /* Herda a família da fonte do elemento pai */
+    font-size: 1.5rem; /* Define o tamanho da fonte do input */
+    transition: all 0.2s ease; /* Adiciona uma transição suave para todas as propriedades */
+    width: 30rem; /* Define a largura do input */
+    color: var(--secondary-color); /* Define a cor do texto do input */
+    margin-right: .5rem; /* Adiciona uma margem à direita do input */
+}
+
+div input::placeholder {
+    font-size: 1.2rem; /* Define o tamanho da fonte do texto de placeholder */
+    font-weight: 300; /* Define o peso da fonte do placeholder */
+    color: var(--secondary-color); /* Define a cor do texto do placeholder */
+}
+
+div input:focus {
+    outline: none; /* Remove a borda de foco padrão */
+    border-color: var(--bg-color); /* Altera a cor da borda ao focar */
+    box-shadow: 0 0 0 0.1rem var(--tertiary-color); /* Adiciona uma sombra de caixa para indicar foco */
+}
+
+#botao-busca {
+    padding: 1rem 2rem; /* Adiciona preenchimento interno ao botão */
+    border-radius: 1rem; /* Arredonda as bordas do botão */
+    border: none; /* Remove a borda padrão do botão */
+    cursor: pointer; /* Muda o cursor para uma "mãozinha" ao passar sobre o botão */
+    font-family: inherit; /* Herda a família da fonte */
+    font-weight: 500; /* Define o peso da fonte */
+    font-size: 1rem; /* Define o tamanho da fonte */
+    white-space: nowrap; /* Impede que o texto do botão quebre em várias linhas */
+    transition: background-color 0.2s ease, color 0.2s ease; /* Adiciona transição suave para cor de fundo e cor do texto */
+    background-color: var(--bg-color); /* Define a cor de fundo do botão */
+    color: var(--secondary-color); /* Define a cor do texto do botão */
+    border: 1px solid var(--bg-color); /* Adiciona uma borda sutil */
+}
+
+#botao-busca:hover {
+    background-color: var(--primary-color); /* Altera a cor de fundo ao passar o mouse */
+    color: var(--bg-color); /* Altera a cor do texto ao passar o mouse */
+    box-shadow: 0 0 0 0.1rem var(--primary-color); /* Adiciona uma sombra de caixa ao passar o mouse */
+}
+
+#botao-busca:active {
+    transform: scale(0.98); /* Efeito de clique, diminuindo levemente o tamanho do botão */
+}
+
+main {
+    overflow-y: scroll; /* Permite a rolagem vertical se o conteúdo exceder a altura */
+    max-width: 80rem; /* Define a largura máxima para o conteúdo principal */
+    margin: 0 auto; /* Centraliza o conteúdo principal horizontalmente */
+    margin-top: 2rem; /* Adiciona uma margem no topo */
+    height: calc(100vh - 10rem - 4rem); /* Calcula a altura para preencher a tela, descontando cabeçalho e outros espaços */
+}
+
+.card-container {
+    display: flex; /* Ativa o layout flexível */
+    flex-wrap: wrap; /* Permite que os itens quebrem para a próxima linha */
+    justify-content: center; /* Centraliza os cards no container */
+    gap: 1.5rem; /* Adiciona um espaçamento entre os cards */
+}
+
+article {
+    background: none; /* Define o fundo como transparente */
+    border-radius: 0; /* Remove o arredondamento das bordas */
+    padding: 0; /* Remove o preenchimento (sobrescrito abaixo) */
+    padding: 0 1rem; /* Adiciona preenchimento nas laterais */
+    margin-bottom: 1.25rem; /* Adiciona uma margem inferior */
+    box-shadow: none; /* Remove qualquer sombra de caixa */
+    transition: background-color 0.3s ease, border-bottom-color 0.3s ease; /* Adiciona transição suave */
+    border-bottom: 1px solid var(--bg-color); /* Adiciona uma linha sutil na parte inferior */
+    padding-bottom: 1.5rem; /* Adiciona preenchimento na parte inferior */
+}
+.card {
+    background-color: var(--tertiary-color); /* Cor de fundo do card */
+    width: 280px; /* Largura do card */
+    padding: 25px; /* Espaçamento interno do card */
+    border-radius: 40px; /* Arredonda os cantos do card */
+    text-align: center; /* Centraliza o texto dentro do card */
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1); /* Adiciona uma sombra sutil */
+}
+
+/* Estilização da imagem dentro do card */
+.card img {
+    width: 160px; /* Largura da imagem */
+    border-radius: 20px; /* Arredonda os cantos da imagem */
+}
+
+article:hover {
+    transform: scale(1.01); /* Aumenta levemente o tamanho do artigo ao passar o mouse */
+    cursor: pointer; /* Muda o cursor para indicar que é clicável */
+    box-shadow: 0 8px 16px rgba(0,0,0,0.2); /* Adiciona uma sombra mais pronunciada no hover */
+}
+
+article h2 {
+    margin-top: 0; /* Remove a margem superior */
+    font-weight: 600; /* Define o peso da fonte */
+    font-size: 1.6rem; /* Define o tamanho da fonte */
+    border-bottom: none; /* Remove a borda inferior */
+    padding-bottom: 0; /* Remove o preenchimento inferior */
+    margin-bottom: 0.25rem; /* Adiciona uma pequena margem inferior */
+    color: var(--quaternary-color); /* Define a cor do texto usando a variável */
+}
+
+article p {
+    margin: 0.5rem 0; /* Adiciona margem em cima e embaixo do parágrafo */
+    line-height: 1.6; /* Define a altura da linha para melhor legibilidade */
+    font-size: 1rem; /* Define o tamanho da fonte */
+    margin-bottom: 0.5rem; /* Adiciona margem inferior */
+    color: var(--secondary-color); /* Define a cor do texto */
+}
+
+article p strong {
+    color: var(--tertiary-color); /* Define a cor para o texto em negrito */
+    font-weight: 400; /* Define o peso da fonte para o texto em negrito */
+}
+
+article a {
+    color: var(--primary-color); /* Define a cor do link */
+    text-decoration: none; /* Remove o sublinhado padrão do link */
+    font-weight: 200; /* Define o peso da fonte do link */
+}
+
+article a:hover {
+    text-decoration: underline; /* Adiciona sublinhado ao passar o mouse sobre o link */
+}
+
+.footer {
+    position: absolute; /* Posiciona o rodapé de forma absoluta em relação ao elemento pai posicionado */
+    bottom: 0; /* Alinha o rodapé na parte inferior */
+    left: 0; /* Alinha o rodapé à esquerda */
+    width: 100%; /* Faz o rodapé ocupar 100% da largura */
+    color: var(--tertiary-color); /* Define a cor do texto do rodapé */
+    background-color: var(--primary-color); /* Define a cor de fundo do rodapé */
+    padding: 15px 20px; /* Adiciona preenchimento interno */
+    border-top: 1px solid #3c4043; /* Adiciona uma borda superior */
+    font-size: 0.8rem; /* Define o tamanho da fonte */
+}
+
+.footer-location {
+    color: #9aa0a6; /* Define a cor do texto da localização */
+    margin-bottom: 10px; /* Adiciona uma margem inferior */
+}
+
+.footer-links {
+    list-style: none; /* Remove os marcadores de lista */
+    display: flex; /* Habilita o layout flexbox */
+    flex-wrap: wrap; /* Permite que os itens quebrem para a próxima linha */
+    justify-content: center; /* Centraliza os links horizontalmente */
+    gap: 15px; /* Adiciona um espaçamento entre os links */
+}
+
+.footer-links a {
+    color: var(--secondary-color); /* Define a cor dos links no rodapé */
+    text-decoration: none; /* Remove o sublinhado */
+    transition: color 0.2s; /* Adiciona uma transição suave para a cor */
+}
+
+.footer-links a:hover {
+    color: var(--accent-color); /* Altera a cor do link ao passar o mouse (variável --accent-color não definida) */
+}
+
+/* --- Estilos do Modal --- */
+
+.modal-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.6);
+    z-index: 100;
+    display: none; /* Oculto por padrão */
+}
+
+.modal {
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    background-color: var(--bg-color);
+    padding: 30px;
+    border-radius: 20px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+    z-index: 101;
+    width: 90%;
+    max-width: 500px;
+    text-align: center;
+    display: none; /* Oculto por padrão */
+}
+
+.modal-visible {
+    display: block;
+}
+
+.modal-close-btn {
+    position: absolute;
+    top: 10px;
+    right: 20px;
+    background: none;
+    border: none;
+    font-size: 2.5rem;
+    color: var(--secondary-color);
+    cursor: pointer;
+}
+
+.modal img {
+    width: 200px;
+    border-radius: 15px;
+    margin-bottom: 15px;
+}
+
+.modal a {
+    display: inline-block;
+    margin-top: 15px;
+    padding: 10px 20px;
+    background-color: var(--primary-color);
+    color: var(--secondary-color);
+    text-decoration: none;
+    border-radius: 10px;
+    transition: background-color 0.3s ease;
+}
+
+.modal a:hover {
+    background-color: var(--quaternary-color);
+    text-decoration: none;
+}
+
+@media (max-width: 768px) {
+    /* Estilos para telas com largura máxima de 768px (tablets) */
+    header {
+        flex-direction: column; /* Empilha os itens do cabeçalho verticalmente */
+        padding: 1rem; /* Ajusta o preenchimento */
+    }
+
+    header h1 {
+        text-align: center; /* Centraliza o título */
+        margin-bottom: 1rem; /* Adiciona margem inferior */
+    }
+
+    div input {
+        width: 90vw; /* Define a largura do input para 90% da largura da tela */
+        font-size: 1.2rem; /* Reduz o tamanho da fonte */
+    }
+
+    main {
+        padding: 0 1rem; /* Ajusta o preenchimento lateral */
+    }
+
+    article:hover {
+        transform: none; /* Remove o efeito de zoom no hover para dispositivos touch */
+    }
+}
+
+@media (max-width: 480px) {
+    /* Estilos para telas com largura máxima de 480px (celulares) */
+    header h1 {
+        font-size: 1rem; /* Reduz o tamanho da fonte do título */
+        max-width: 70%; /* Limita a largura máxima */
+        word-wrap: break-word; /* Permite que palavras longas quebrem a linha */
+    }
+
+    div input,
+    div input::placeholder {
+        font-size: 1rem; /* Reduz o tamanho da fonte do input e do placeholder */
+    }
+
+    article h2 {
+        font-size: 1.3rem; /* Reduz o tamanho da fonte do título do artigo */
+    }
+
+    div {
+        display: flex; /* Habilita flexbox */
+        align-items: center; /* Alinha itens ao centro */
+        justify-content: center; /* Centraliza itens */
+        flex-direction: column; /* Empilha os itens verticalmente */
+        gap: 0.5rem; /* Adiciona um pequeno espaçamento entre os itens */
+    }
+
+    .footer {
+        display: none; /* Oculta o rodapé em telas pequenas */
+    }
+
+    button {
+        margin-top: 1rem; /* Adiciona margem no topo do botão */
+    }
+}

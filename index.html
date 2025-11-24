@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Crochet</title>
+</head>
+<body>
+    <header>
+        <h1>Crochet</h1>
+        <div>
+            <input type="text" placeholder="Pesquise o que deseja">
+            <button id="botao-busca" onclick="iniciarBusca()">Buscar</button>
+        </div>
+    </header>
+
+    <main>
+        <section id="card-container" class="card-container">
+            <!-- 1 -->
+            <article class="card">
+                <img src="https://i.pinimg.com/originals/2b/d7/19/2bd7190071c108f6d0dc3044458f3e58.jpg" alt="imagem">
+                <h2 class="card-titulo">Ponto Corrente (Correntinha)</h2>
+                <p class="card-ano">Século XIX</p>
+                <p class="card-descricao">O ponto corrente é o ponto básico do crochê e serve como base para quase todos os trabalhos, formando uma corrente de elos.</p>
+            </article>
+
+            <!-- 2 -->
+            <article class="card">
+                <img src="https://tse4.mm.bing.net/th/id/OIP.kKojGpLZsA2jPKgad0korgHaD4?rs=1&pid=ImgDetMain&o=7&rm=3" alt="imagem">
+                <h2 class="card-titulo">Ponto Baixo</h2>
+                <p class="card-ano">Século XIX</p>
+                <p class="card-descricao">Ponto firme e compacto usado em peças estruturadas como amigurumis, criando textura fechada e resistente.</p>
+            </article>
+
+            <!-- 3 -->
+            <article class="card">
+                <img src="https://i.pinimg.com/originals/a5/c7/59/a5c759009c4eed5dfeb6b9637a260c43.jpg" alt="imagem">
+                <h2 class="card-titulo">Amigurumi</h2>
+                <p class="card-ano">1950</p>
+                <p class="card-descricao">Técnica japonesa de criar bonecos de crochê ou tricô, muito usada para confeccionar animais e personagens.</p>
+            </article>
+
+            <!-- 4 -->
+            <article class="card">
+                <img src="https://th.bing.com/th/id/R.5ba53c8c8d6053e110bb0b3e14f153b5?rik=vpbFi4NwS%2bnepQ&pid=ImgRaw&r=0" alt="imagem">
+                <h2 class="card-titulo">Agulha de Crochê</h2>
+                <p class="card-ano">1800</p>
+                <p class="card-descricao">Ferramenta usada para puxar loops do fio através de outros loops, podendo ser de alumínio, aço, madeira ou plástico.</p>
+            </article>
+
+            <!-- 5 -->
+            <article class="card">
+                <img src="https://tse2.mm.bing.net/th/id/OIP.5j3VYJOpaNxC83mUDRSI9AHaHa?rs=1&pid=ImgDetMain&o=7&rm=3" alt="imagem">
+                <h2 class="card-titulo">Fio de Algodão para Crochê</h2>
+                <p class="card-ano">Século XVIII</p>
+                <p class="card-descricao">Fio resistente e macio, ideal para peças de verão, amigurumis e decoração.</p>
+            </article>
+
+            <!-- 6 -->
+            <article class="card">
+                <img src="https://tse1.mm.bing.net/th/id/OIP.dwdBMxbGmNnfgoExieCPPAHaM_?rs=1&pid=ImgDetMain&o=7&rm=3" alt="imagem">
+                <h2 class="card-titulo">Gráficos de Crochê</h2>
+                <p class="card-ano">1900</p>
+                <p class="card-descricao">Representações visuais de pontos usando símbolos internacionais para seguir receitas mesmo sem texto.</p>
+            </article>
+
+            <!-- 7 -->
+            <article class="card">
+                <img src="https://i.pinimg.com/originals/a0/a2/d6/a0a2d6608ead92cb5f8532e1c40631f2.jpg" alt="imagem">
+                <h2 class="card-titulo">Crochê Irlandês</h2>
+                <p class="card-ano">1840</p>
+                <p class="card-descricao">Estilo tradicional com motifs florais tridimensionais conectados por redes delicadas.</p>
+            </article>
+
+            <!-- 8 -->
+            <article class="card">
+                <img src="https://th.bing.com/th/id/R.56b3b65d066d15b634d67d7cf05f4988?rik=kIRwzMCHX%2bR1%2bQ&pid=ImgRaw&r=0" alt="imagem">
+                <h2 class="card-titulo">Granny Square (Quadradinho da Vovó)</h2>
+                <p class="card-ano">1960</p>
+                <p class="card-descricao">Bloco quadrado construído em voltas, usado em mantas, roupas e bolsas.</p>
+            </article>
+
+            <!-- 9 -->
+            <article class="card">
+                <img src="https://tse2.mm.bing.net/th/id/OIP.NP9sHsypND1MTGfLcwzNNQHaEK?rs=1&pid=ImgDetMain&o=7&rm=3" alt="imagem">
+                <h2 class="card-titulo">Ponto Alto</h2>
+                <p class="card-ano">Século XIX</p>
+                <p class="card-descricao">Ponto alongado que cria peças leves e arejadas, sendo um dos mais usados em crochê.</p>
+            </article>
+
+            <!-- 10 -->
+            <article class="card">
+                <img src="https://tse4.mm.bing.net/th/id/OIP.SVT9ORDEY0FyVliX0qI6DwHaEK?rs=1&pid=ImgDetMain&o=7&rm=3" alt="imagem">
+                <h2 class="card-titulo">Ponto Alto Duplo</h2>
+                <p class="card-ano">Século XIX</p>
+                <p class="card-descricao">Versão mais longa do ponto alto, ideal para xales e peças com caimento fluido.</p>
+            </article>
+
+            <!-- 11 -->
+            <article class="card">
+                <img src="https://tse2.mm.bing.net/th/id/OIP.WCapm1XrJVNFwfosH77VwwHaLH?rs=1&pid=ImgDetMain&o=7&rm=3" alt="imagem">
+                <h2 class="card-titulo">Anel Mágico</h2>
+                <p class="card-ano">1990</p>
+                <p class="card-descricao">Método de iniciar peças circulares sem deixar buraco no centro, essencial para amigurumis.</p>
+            </article>
+
+            <!-- 12 -->
+            <article class="card">
+                <img src="https://i.pinimg.com/originals/e5/8b/ff/e58bff87caf4a5b0fd4b5bee82f2ac60.jpg" alt="imagem">
+                <h2 class="card-titulo">Ponto Pipoca</h2>
+                <p class="card-ano">1900</p>
+                <p class="card-descricao">Ponto em relevo que cria pequenas bolinhas, ideal para mantas, almofadas e roupas.</p>
+            </article>
+
+            <!-- 13 -->
+            <article class="card">
+                <img src="https://tse4.mm.bing.net/th/id/OIP.3A1t_U0bBpP1zGuDfOawGwHaHa?rs=1&pid=ImgDetMain&o=7&rm=3" alt="imagem">
+                <h2 class="card-titulo">Tapeçaria em Crochê (Tapestry Crochet)</h2>
+                <p class="card-ano">Origem indígena</p>
+                <p class="card-descricao">Técnica que usa duas ou mais cores simultâneas para criar desenhos e padrões geométricos.</p>
+            </article>
+
+            <!-- 14 -->
+            <article class="card">
+                <img src="https://tse4.mm.bing.net/th/id/OIP.momTyHDkTTE3iY8REZkT2AHaD4?rs=1&pid=ImgDetMain&o=7&rm=3" alt="imagem">
+                <h2 class="card-titulo">Crochê Tunisiano</h2>
+                <p class="card-ano">Século XIX</p>
+                <p class="card-descricao">Técnica híbrida entre crochê e tricô, usando uma agulha longa. Cria texturas firmes e elegantes.</p>
+            </article>
+
+            <!-- 15 -->
+            <article class="card">
+                <img src="https://down-br.img.susercontent.com/file/sg-11134201-22110-mbzncb9j42jvae" alt="imagem">
+                <h2 class="card-titulo">Barbante nº 6</h2>
+                <p class="card-ano">Década de 1980</p>
+                <p class="card-descricao">Fio grosso e resistente muito usado em tapetes e decoração.</p>
+            </article>
+
+            <!-- 16 -->
+            <article class="card">
+                <img src="https://tse3.mm.bing.net/th/id/OIP.4imxY3kLHKBnKXA_jfu7cwHaEK?rs=1&pid=ImgDetMain&o=7&rm=3" alt="imagem">
+                <h2 class="card-titulo">Square Africano (African Flower)</h2>
+                <p class="card-ano">Século XX</p>
+                <p class="card-descricao">Motivo floral hexagonal muito colorido, usado em mantas, bolsas e roupas.</p>
+            </article>
+
+            <!-- 17 -->
+            <article class="card">
+                <img src="https://tse4.mm.bing.net/th/id/OIP.IQQeiFne9AkUScMOO0lv7gHaHa?rs=1&pid=ImgDetMain&o=7&rm=3" alt="imagem">
+                <h2 class="card-titulo">Filet Crochet</h2>
+                <p class="card-ano">Século XIX</p>
+                <p class="card-descricao">Técnica que usa blocos cheios e vazios para criar desenhos semelhantes a bordado.</p>
+            </article>
+
+            <!-- 18 -->
+            <article class="card">
+                <img src="https://th.bing.com/th/id/R.30c6f83ec959d81273199f38dab92d3a?rik=QpCs9TNUim4MsA&riu=http%3a%2f%2flfntextiles.com%2fwp-content%2fuploads%2f2013%2f08%2fDSCN0175.jpg&ehk=QsXqJGXws4zOE7O3j0R70fF2qOs9jbc2X%2blZDrez2WY%3d&risl=&pid=ImgRaw&r=0" alt="imagem">
+                <h2 class="card-titulo">Sophie Digard</h2>
+                <p class="card-ano">1990</p>
+                <p class="card-descricao">Designer francesa conhecida por peças extremamente detalhadas e coloridas em crochê.</p>
+            </article>
+
+            <!-- 19 -->
+            <article class="card">
+                <img src="https://tse1.mm.bing.net/th/id/OIP.hwXvt-v9mcQoZsN3lM0GaAHaFh?rs=1&pid=ImgDetMain&o=7&rm=3" alt="imagem">
+                <h2 class="card-titulo">C2C (Corner to Corner)</h2>
+                <p class="card-ano">2010</p>
+                <p class="card-descricao">Técnica que constrói peças do canto ao centro, muito usada para mantas em estilo pixel-art.</p>
+            </article>
+
+            <!-- 20 -->
+            <article class="card">
+                <img src="https://www.artesanatopassoapassoja.com.br/wp-content/uploads/2021/03/39304312_1990148517682117_7405335642000850944_n-768x768.jpg" alt="imagem">
+                <h2 class="card-titulo">Crochê com Fio de Malha</h2>
+                <p class="card-ano">2015</p>
+                <p class="card-descricao">Técnica moderna que usa fios reciclados de tecido para produzir cestos, bolsas e decoração.</p>
+            </article>
+            <!-- <article class="card">
+                <img src="" alt="">
+                <h2>Ponto Corrente (Correntinha)</h2>
+                <p>Século XIX</p>
+                <p> ponto corrente é o ponto básico do crochê e serve como base para quase todos os trabalhos, formando uma corrente de elos.</p>
+                <a href="https://www.circulo.com.br/blog/pontos-de-croche" target="_blank">Saiba mais</a>
+            </article> -->
+        </section>
+    </main>
+
+    <footer class="footer">
+        <ul class="footer-links">
+            <li>
+                <a href="https://www.circulo.com.br/" target="_blank">Círculo</a>
+            </li>
+            <li>
+                <a href="https://blog.pingouin.com.br/" target="_blank">Pingouin</a>
+            </li>
+            <li>
+                <a href="https://crochetist.com/#:~:text=Crochetist.com%20offers%20a%20wide%20range%20of%20free%20crochet,ideas%20to%20bring%20your%20crochet%20projects%20to%20life%21" target="_blank">Crochetist</a>
+            </li>
+        </ul>
+    </footer>
+    <script src="script.js"></script>
+
+    <!-- Estrutura do Modal/Pop-up -->
+    <div id="modal-overlay" class="modal-overlay"></div>
+    <div id="modal" class="modal">
+        <button id="modal-close-btn" class="modal-close-btn">&times;</button>
+        <img id="modal-img" src="" alt="Imagem do card">
+        <h2 id="modal-title"></h2>
+        <p id="modal-year"></p>
+        <p id="modal-desc"></p>
+        <a id="modal-link" href="#" target="_blank" rel="noopener noreferrer">Saiba mais</a>
+    </div>
+
+</body>
+</html>
